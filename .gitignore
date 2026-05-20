@@ -1,0 +1,14 @@
+# Artifacts and binaries
+artifacts/
+*.tar.gz
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+.dockerignore
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
